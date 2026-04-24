@@ -1,9 +1,5 @@
-import React from "react";
-import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { CategoryCard } from "@/components/CategoryCard";
-import { Search } from "lucide-react";
-import { Input } from "@/components/ui/input";
 
 export default function Home() {
   return (
@@ -48,19 +44,6 @@ export default function Home() {
             لادوات المعمار و السباكة و الكهرباء و التوريدات
           </motion.p>
 
-          <motion.div 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.4, duration: 0.5 }}
-            className="w-full max-w-xl relative"
-          >
-            <Search className="absolute right-4 top-1/2 -translate-y-1/2 h-6 w-6 text-muted-foreground" />
-            <Input 
-              type="search" 
-              placeholder="ابحث عن منتج..." 
-              className="w-full h-14 pl-4 pr-14 text-lg rounded-full shadow-lg border-primary/20 bg-background/80 backdrop-blur focus-visible:ring-primary"
-            />
-          </motion.div>
         </div>
       </section>
 
