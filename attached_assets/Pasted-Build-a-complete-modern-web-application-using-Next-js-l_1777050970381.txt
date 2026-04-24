@@ -1,0 +1,138 @@
+Build a complete modern web application using **Next.js (latest version with App Router)** for a store named:
+
+**"شركة الاهرام الحديثة"**
+And below it display:
+**"لادوات المعمار و السباكة و الكهرباء و التوريدات"**
+
+---
+
+📌 **Language & Direction (VERY IMPORTANT):**
+
+* The entire website must be in **Arabic language**
+* Use **RTL (Right-To-Left) layout**
+* Ensure proper Arabic fonts (like Cairo or Tajawal)
+* Align all text and UI components to match Arabic UX standards
+
+---
+
+📌 **General Design:**
+
+* When the website loads, display the **logo centered** on the screen (I will provide it later)
+* Automatically **extract the color palette from the logo** and apply it across the entire website (primary, secondary, background, buttons)
+* Below the logo, show the company name in a **large, bold Arabic font**
+* Below that, show the description text
+* Use a **modern, clean UI design**
+* Fully **responsive** (mobile + desktop)
+
+---
+
+📌 **Homepage:**
+Display 3 main buttons:
+
+1. ادوات سباكة
+2. ادوات كهرباء
+3. ادوات معمار
+
+---
+
+📌 **Plumbing Section (ادوات سباكة):**
+When clicked:
+
+* Navigate to a page showing 3 image cards:
+
+  * صرف
+  * تغذية
+  * اكسسوارات
+
+📌 When clicking **صرف**:
+
+* Open a page with 2 options:
+
+  * مواسير
+  * اكسسوارات
+
+📌 When clicking any option:
+
+* Open a **Product List Page**:
+
+  * Contains **60 products**
+  * Displayed as:
+    منتج 1 → منتج 60
+
+---
+
+📌 **Electrical Section (ادوات كهرباء):**
+
+* Same structure
+* Categories:
+
+  * تأسيس
+  * تشطيب
+* Each opens a list of **60 products**
+
+---
+
+📌 **Construction Section (ادوات معمار):**
+
+* Opens directly a product list
+* Contains **100 products**
+
+---
+
+📌 **Background Effect (VERY IMPORTANT):**
+For every product list page:
+
+* Add a **relevant background image**
+* Apply **blur effect** using:
+
+  * `backdrop-filter: blur(...)` or `filter: blur(...)`
+* Add overlay (Glass effect)
+* Ensure content is clearly visible above background
+
+---
+
+📌 **Next.js Requirements:**
+
+* Use **App Router**
+* Use clean component structure:
+
+  * Navbar
+  * Home
+  * Category Page
+  * Product List Page
+* Use React hooks when needed
+* Follow best practices
+
+---
+
+📌 **UI/UX Design:**
+
+* Arabic-friendly UI
+* Cards + Hover Effects
+* Smooth animations (Framer Motion if possible)
+* Grid layout
+* Back button
+
+---
+
+📌 **Advanced Features:**
+
+* Search bar (بحث)
+* Lazy loading
+* Scroll animations
+
+---
+
+📌 **Project Structure:**
+
+* Organized folders and reusable components
+* Clean, scalable code
+
+---
+
+📌 **IMPORTANT:**
+
+* Provide full working code
+* Include all components and styling
+* Ready to run immediately
+* Ensure colors are dynamically extracted from the logo

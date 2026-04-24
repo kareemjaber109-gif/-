@@ -1,0 +1,50 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "kV1816Ll0VZQ8gULcDjhx"
+uri = "file://artifacts/ahram/public/images/plumbing-bg.png"
+type = "image"
+title = "plumbing background warehouse pipes"
+
+[[generated]]
+id = "njcO_0O8BpQg_oUsummZR"
+uri = "file://artifacts/ahram/public/images/electrical-bg.png"
+type = "image"
+title = "electrical background wiring"
+
+[[generated]]
+id = "dX7bFSiSTBBsYrXH-3YCa"
+uri = "file://artifacts/ahram/public/images/construction-bg.png"
+type = "image"
+title = "construction background site"
+
+[[generated]]
+id = "xoEalPBAecJE3WDS416Ji"
+uri = "file://artifacts/ahram/public/images/drainage.png"
+type = "image"
+title = "plumbing drainage pipes"
+
+[[generated]]
+id = "4SMLcPP-GOQIF9ZfTp5Rm"
+uri = "file://artifacts/ahram/public/images/supply.png"
+type = "image"
+title = "plumbing water supply"
+
+[[generated]]
+id = "8GVdjBnsiqv489geSyFLZ"
+uri = "file://artifacts/ahram/public/images/plumbing-acc.png"
+type = "image"
+title = "plumbing accessories"
+
+[[generated]]
+id = "5ZWdpe8UIz4fy6QgQk8Ws"
+uri = "file://artifacts/ahram/public/images/elec-install.png"
+type = "image"
+title = "electrical installation wiring"
+
+[[generated]]
+id = "ppe3EL5y-0Uy53Zpj84ot"
+uri = "file://artifacts/ahram/public/images/elec-finish.png"
+type = "image"
+title = "electrical finishing switches"
