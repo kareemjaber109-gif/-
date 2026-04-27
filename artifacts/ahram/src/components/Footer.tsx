@@ -1,8 +1,11 @@
-import { MessageCircle, Phone, MapPin } from "lucide-react";
+import { MessageCircle, Phone, MapPin, Code2 } from "lucide-react";
 
-const WHATSAPP_NUMBER = "201000000000";
-const PHONE_DISPLAY = "01000000000";
-const ADDRESS = "القاهرة، مصر";
+const WHATSAPP_NUMBER = "201017323586";
+const PHONE_DISPLAY = "01017323586";
+const ADDRESS = "العريش، شمال سيناء";
+const ADDRESS_DETAILS = "شارع الجيش خلف صيدلية سدرى";
+const MAP_URL = "https://maps.app.goo.gl/SgWkN9NmV8YAtmxi6";
+const DEV_PHONE = "01120878950";
 
 export function Footer() {
   return (
@@ -60,22 +63,42 @@ export function Footer() {
               </span>
             </a>
 
-            <div className="flex items-center gap-3 px-5 py-3 rounded-full bg-card/60 border border-border/60 shadow-lg">
+            <a
+              href={MAP_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="group flex items-center gap-3 px-5 py-3 rounded-full bg-card/60 border border-border/60 hover:bg-card/80 hover:border-primary/40 transition-all duration-300 shadow-lg"
+            >
               <span className="flex items-center justify-center w-9 h-9 rounded-full bg-secondary text-secondary-foreground shadow-md">
                 <MapPin className="h-4 w-4" />
               </span>
-              <span className="font-semibold text-foreground">{ADDRESS}</span>
-            </div>
+              <div className="flex flex-col items-start">
+                <span className="font-semibold text-foreground leading-tight">{ADDRESS}</span>
+                <span className="text-[10px] text-muted-foreground">{ADDRESS_DETAILS}</span>
+              </div>
+            </a>
           </div>
 
           {/* Divider */}
           <div className="w-full max-w-md h-px bg-gradient-to-r from-transparent via-border to-transparent" />
 
-          {/* Copyright */}
-          <p className="text-xs md:text-sm text-muted-foreground">
-            &copy; {new Date().getFullYear()} شركة الاهرام الحديثة. جميع الحقوق
-            محفوظة.
-          </p>
+          {/* Copyright and Developer Info */}
+          <div className="flex flex-col items-center gap-4 text-muted-foreground">
+            <p className="text-xs md:text-sm">
+              &copy; {new Date().getFullYear()} شركة الاهرام الحديثة. جميع الحقوق
+              محفوظة.
+            </p>
+            
+            <a 
+              href={`https://wa.me/2${DEV_PHONE}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center gap-2 text-[10px] opacity-60 hover:opacity-100 transition-opacity"
+            >
+              <Code2 className="h-3 w-3" />
+              <span>كودو للمواقع و الخدمات البرمجية {DEV_PHONE}</span>
+            </a>
+          </div>
         </div>
       </div>
     </footer>

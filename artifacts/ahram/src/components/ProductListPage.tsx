@@ -5,20 +5,22 @@ import { BackButton } from "./BackButton";
 
 interface ProductListPageProps {
   title: string;
-  count: number;
+  count?: number;
+  productNames?: string[];
   bgImage: string;
   category: "plumbing" | "electrical" | "construction";
   parentHref: string;
 }
 
-export function ProductListPage({ title, count, bgImage, category, parentHref }: ProductListPageProps) {
+export function ProductListPage({ title, count = 0, productNames = [], bgImage, category, parentHref }: ProductListPageProps) {
   const products = useMemo(() => {
-    return Array.from({ length: count }, (_, i) => ({
+    const finalCount = productNames.length > 0 ? productNames.length : count;
+    return Array.from({ length: finalCount }, (_, i) => ({
       id: i + 1,
-      name: `منتج ${i + 1}`,
+      name: productNames[i] || `منتج ${i + 1}`,
       category
     }));
-  }, [count, category]);
+  }, [count, productNames, category]);
 
   return (
     <div className="min-h-screen relative pb-20">
